@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Sandeep Pal — Lead Software Engineer architecting high-performance distributed systems. 9+ years of experience across GenAI, backend, cloud and data-intensive platforms." />
+  <title>Sandeep Pal — Lead Software Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CDN (utility styling) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            base: '#0B0F19',
+            surface: '#111827',
+            violet: '#8B5CF6',
+            cyan: '#22D3EE',
+            emerald: '#34D399',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-base text-slate-300 font-sans antialiased selection:bg-violet/30">
+
+  <div class="bg-hex-pattern" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="font-mono text-lg font-bold tracking-tight text-white">
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="hidden md:inline-flex btn-glow text-sm px-4 py-2">Let's Talk</a>
+
+      <!-- Hamburger -->
+      <button id="hamburger" aria-label="Toggle menu" class="md:hidden flex flex-col gap-1.5 p-2">
+        <span class="bar block w-6 h-0.5 bg-white transition-all"></span>
+        <span class="bar block w-6 h-0.5 bg-white transition-all"></span>
+        <span class="bar block w-6 h-0.5 bg-white transition-all"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu md:hidden border-t border-white/5 bg-base/95 backdrop-blur-xl">
+      <ul class="flex flex-col px-6 py-4 gap-1 text-sm">
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="relative z-10 min-h-screen flex items-center overflow-hidden pt-16">
+    <div class="hero-glow"></div>
+    <div class="max-w-6xl mx-auto px-6 w-full grid lg:grid-cols-[1.4fr_1fr] gap-12 items-center relative z-10">
+
+      <div class="reveal">
+        <div class="avatar-ring tilt-shadow mb-6">
+          <img src="profile.jpeg" alt="Sandeep Pal — Lead Software Engineer" width="112" height="112"
+            fetchpriority="high" decoding="async" />
+        </div>
+
+        <p class="font-mono text-cyan text-sm mb-5 flex items-center gap-2">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald pulse-dot"></span>
+          Available for Senior Software Engineer &amp; Lead Engineer roles
+        </p>
+
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.05]">
+          Sandeep <span class="grad-text">Pal</span>
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-xl text-slate-400 font-mono h-8">
+          <span id="typewriter"></span><span class="type-caret">|</span>
+        </p>
+
+        <p class="mt-6 max-w-xl text-slate-400 leading-relaxed">
+          I design and ship resilient, high-throughput distributed systems — from GenAI-powered
+          platforms to banking-grade transaction engines that stay up when it matters.
+        </p>
+
+        <!-- Metric badges -->
+        <div class="mt-8 flex flex-wrap gap-3">
+          <div class="metric-badge"><span class="metric-num">9+</span> Years Exp</div>
+          <div class="metric-badge"><span class="metric-num">20+</span> Secure APIs Built</div>
+          <div class="metric-badge"><span class="metric-num">99.95%</span> Availability Delivered</div>
+        </div>
+
+        <!-- CTA -->
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#projects" class="btn-glow px-6 py-3">View Work</a>
+          <a href="https://www.linkedin.com/in/er-sandeep-pal" target="_blank" rel="noopener"
+            class="btn-ghost px-6 py-3">Connect</a>
+        </div>
+      </div>
+
+      <!-- Code card -->
+      <div class="reveal hidden lg:block" style="--delay:.15s">
+        <div class="code-card tilt-shadow">
+          <div class="flex gap-2 mb-4">
+            <span class="w-3 h-3 rounded-full bg-red-500/70"></span>
+            <span class="w-3 h-3 rounded-full bg-yellow-500/70"></span>
+            <span class="w-3 h-3 rounded-full bg-emerald/70"></span>
+          </div>
+          <pre class="font-mono text-[13px] leading-relaxed"><code><span class="text-violet">const</span> <span class="text-cyan">engineer</span> = {
+  role:    <span class="text-emerald">'Lead Software Engineer'</span>,
+  focus:   <span class="text-emerald">'Distributed Systems'</span>,
+  scale:   <span class="text-emerald">'millions / day'</span>,
+  uptime:  <span class="text-emerald">'99.95%'</span>,
+  ai:      [<span class="text-emerald">'Claude'</span>, <span class="text-emerald">'RAG'</span>, <span class="text-emerald">'MCP'</span>],
+  shipping: <span class="text-violet">true</span>,
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <p class="section-sub">Filter by domain — click a category to focus the stack.</p>
+      </div>
+
+      <!-- Category chips -->
+      <div id="skillFilters" class="reveal flex flex-wrap gap-3 mt-8">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="genai">GenAI &amp; AI Integration</button>
+        <button class="chip" data-filter="backend">Backend Development</button>
+        <button class="chip" data-filter="cloud">Frontend &amp; Cloud</button>
+        <button class="chip" data-filter="data">Databases</button>
+        <button class="chip" data-filter="messaging">Messaging &amp; Integration</button>
+        <button class="chip" data-filter="security">Security</button>
+      </div>
+
+      <!-- Skills grid -->
+      <div id="skillsGrid" class="reveal grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+        <!-- GenAI -->
+        <span class="skill-tag" data-cat="genai">Claude API</span>
+        <span class="skill-tag" data-cat="genai">LangChain</span>
+        <span class="skill-tag" data-cat="genai">LLM</span>
+        <span class="skill-tag" data-cat="genai">RAG</span>
+        <span class="skill-tag" data-cat="genai">MCP</span>
+        <span class="skill-tag" data-cat="genai">Vector Databases</span>
+        <span class="skill-tag" data-cat="genai">Prompt Engineering</span>
+        <!-- Backend -->
+        <span class="skill-tag" data-cat="backend">Node.js</span>
+        <span class="skill-tag" data-cat="backend">NestJS</span>
+        <span class="skill-tag" data-cat="backend">Java 8</span>
+        <span class="skill-tag" data-cat="backend">Spring Boot</span>
+        <span class="skill-tag" data-cat="backend">Microservices Architecture</span>
+        <!-- Cloud -->
+        <span class="skill-tag" data-cat="cloud">React.js</span>
+        <span class="skill-tag" data-cat="cloud">JavaScript (ES6+)</span>
+        <span class="skill-tag" data-cat="cloud">TypeScript</span>
+        <span class="skill-tag" data-cat="cloud">AWS S3</span>
+        <span class="skill-tag" data-cat="cloud">AWS ECS</span>
+        <span class="skill-tag" data-cat="cloud">AWS Lambda</span>
+        <!-- Data -->
+        <span class="skill-tag" data-cat="data">MySQL</span>
+        <span class="skill-tag" data-cat="data">PostgreSQL</span>
+        <span class="skill-tag" data-cat="data">MongoDB</span>
+        <span class="skill-tag" data-cat="data">Redis</span>
+        <!-- Messaging & Integration -->
+        <span class="skill-tag" data-cat="messaging">Apache Kafka</span>
+        <span class="skill-tag" data-cat="messaging">BullMQ</span>
+        <!-- Security -->
+        <span class="skill-tag" data-cat="security">JWT</span>
+        <span class="skill-tag" data-cat="security">SSO</span>
+        <span class="skill-tag" data-cat="security">LDAP</span>
+        <span class="skill-tag" data-cat="security">RBAC</span>
+        <span class="skill-tag" data-cat="security">OIDC</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-sub">Click any role to expand the highlights.</p>
+      </div>
+
+      <div class="timeline mt-12">
+
+        <!-- Item -->
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <button class="tl-head" aria-expanded="false">
+            <div>
+              <h3 class="tl-role">Lead Software Engineer <span class="tl-company">· Synechron Pvt Ltd</span></h3>
+              <p class="tl-meta">Jan 2025 – Present &nbsp;·&nbsp; Client: Asurion, USA</p>
+            </div>
+            <span class="tl-chevron">＋</span>
+          </button>
+          <div class="tl-body">
+            <ul>
+              <li>Lead the architecture of a global device-protection platform processing millions of insurance claims.
+              </li>
+              <li>Own event-driven services on AWS Lambda with SNS/SQS and OpenSearch for real-time claim search.</li>
+              <li>Mentor engineers and drive delivery standards, code reviews and system-design decisions.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item -->
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <button class="tl-head" aria-expanded="false">
+            <div>
+              <h3 class="tl-role">Senior Software Engineer <span class="tl-company">· Speridian Technology Pvt
+                  Ltd</span></h3>
+              <p class="tl-meta">Dec 2021 – Dec 2024 &nbsp;·&nbsp; Client: Emirates NBD, Dubai</p>
+            </div>
+            <span class="tl-chevron">＋</span>
+          </button>
+          <div class="tl-body">
+            <ul>
+              <li>Built a high-throughput document-management platform handling millions of banking documents daily.
+              </li>
+              <li>Engineered Kafka-based pipelines with Node.js, TypeScript and MongoDB for reliable ingestion.</li>
+              <li>Delivered 99.95% availability across mission-critical banking workloads.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item -->
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <button class="tl-head" aria-expanded="false">
+            <div>
+              <h3 class="tl-role">Software Engineer <span class="tl-company">· Mphasis Pvt Ltd</span></h3>
+              <p class="tl-meta">Apr 2020 – Nov 2021 &nbsp;·&nbsp; Client: First Republic Bank, USA</p>
+            </div>
+            <span class="tl-chevron">＋</span>
+          </button>
+          <div class="tl-body">
+            <ul>
+              <li>Developed secure banking APIs and microservices for core financial workflows.</li>
+              <li>Improved system reliability and observability across distributed services.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item -->
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <button class="tl-head" aria-expanded="false">
+            <div>
+              <h3 class="tl-role">Software Engineer <span class="tl-company">· Harbinger Knowledge Product Pvt.
+                  Ltd.</span></h3>
+              <p class="tl-meta">Dec 2018 – Mar 2020 &nbsp;·&nbsp; Clients: Workday, CultureMonkey</p>
+            </div>
+            <span class="tl-chevron">＋</span>
+          </button>
+          <div class="tl-body">
+            <ul>
+              <li>Built product features for enterprise HR and employee-engagement platforms.</li>
+              <li>Collaborated with global product teams to ship customer-facing modules.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item -->
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <button class="tl-head" aria-expanded="false">
+            <div>
+              <h3 class="tl-role">Software Engineer <span class="tl-company">· Sevenmentor Pvt. Ltd.</span></h3>
+              <p class="tl-meta">Sep 2016 – Oct 2018</p>
+            </div>
+            <span class="tl-chevron">＋</span>
+          </button>
+          <div class="tl-body">
+            <ul>
+              <li>Delivered web applications and foundational backend services.</li>
+              <li>Established engineering fundamentals across the full stack.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="section-title">Signature Systems</h2>
+        <p class="section-sub">Architectural achievements, not toy apps.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+
+        <article class="project-card tilt-shadow reveal">
+          <div class="proj-num">01</div>
+          <h3 class="proj-title">Global Device Protection Platform</h3>
+          <p class="proj-desc">Event-driven platform processing millions of insurance claims with real-time search and
+            resilient async workflows.</p>
+          <div class="proj-tags">
+            <span>Node.js</span><span>AWS Lambda</span><span>SNS/SQS</span><span>OpenSearch</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-shadow reveal" style="--delay:.1s">
+          <div class="proj-num">02</div>
+          <h3 class="proj-title">High-Throughput Document Management</h3>
+          <p class="proj-desc">Banking-grade ingestion pipeline handling millions of documents daily with guaranteed
+            delivery and ordering.</p>
+          <div class="proj-tags">
+            <span>Node.js</span><span>TypeScript</span><span>Apache Kafka</span><span>MongoDB</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-shadow reveal" style="--delay:.2s">
+          <div class="proj-num">03</div>
+          <h3 class="proj-title">High-Volume Financial Transaction Engine</h3>
+          <p class="proj-desc">Core transaction engine boosting throughput by 30% under peak banking load with strong
+            consistency guarantees.</p>
+          <div class="proj-tags">
+            <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>MSSQL</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / FOOTER ============ -->
+  <footer id="contact" class="section pb-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="footer-panel tilt-shadow reveal grid lg:grid-cols-2 gap-12">
+
+        <div>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-sub max-w-md">
+            Have a hard scaling problem or an AI platform to architect? Let's talk.
+          </p>
+
+          <div class="mt-8 space-y-3">
+            <a href="mailto:er.pal.sandeep@outlook.com" class="contact-link">
+              <span class="contact-ico">✉</span> er.pal.sandeep@outlook.com
+            </a>
+            <a href="https://www.linkedin.com/in/er-sandeep-pal" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-ico">in</span> linkedin.com/in/er-sandeep-pal
+            </a>
+            <a href="https://github.com/dev-sandeep-pal" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-ico">⌘</span> github.com/dev-sandeep-pal
+            </a>
+          </div>
+        </div>
+
+        <!-- Placeholder contact form -->
+        <form id="contactForm" class="space-y-4" novalidate>
+          <div>
+            <label class="form-label" for="name">Name</label>
+            <input id="name" type="text" class="form-input" placeholder="Your name" required />
+          </div>
+          <div>
+            <label class="form-label" for="email">Email</label>
+            <input id="email" type="email" class="form-input" placeholder="you@company.com" required />
+          </div>
+          <div>
+            <label class="form-label" for="message">Message</label>
+            <textarea id="message" rows="4" class="form-input resize-none" placeholder="Tell me about your project…"
+              required></textarea>
+          </div>
+          <button type="submit" class="btn-glow w-full py-3">Send Message</button>
+          <p id="formNote" class="text-xs text-slate-500 text-center hidden"></p>
+        </form>
+      </div>
+
+      <div
+        class="mt-12 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
+        <p>© <span id="year"></span> Sandeep Pal. Built with vanilla JS.</p>
+        <p class="font-mono">Architecting high-performance distributed systems.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
